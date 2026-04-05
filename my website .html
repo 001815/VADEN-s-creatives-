@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VADEN Creatives</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+        }
+        header {
+            background: linear-gradient(to right, #333, #555);
+            text-decoration-color: orange;
+            padding: 1em;
+            text-align: center;
+            background-image: url('https://i.postimg.cc/5ydWRNSF/IMG-20260403-WA0016.jpg');/* test image */
+        }
+        nav 8
+        nav a {
+            color: green;
+            margin: 0 1em;
+            text-decoration: none;
+            transition: color 0.2s;
+            cursor: pointer;
+        }
+        nav a:hover {
+            color: #ccc;
+        }
+        section {
+            padding: 2em;
+            display: none;
+        }
+        footer {
+            background: #333;
+            color: #fff;
+            padding: 1em;
+            text-align: center;
+            clear: both;
+            #home img {
+    max-width: 100%;
+    height: auto;
+    margin: 20px auto;
+    display: block;
+    .portfolio-item {
+    margin: 20px;
+    display: inline-block;
+    width: 30%;
+}
+
+.portfolio-item img {
+    max-width: 100%;
+    height: auto;
+}
+
+}
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1 style="color:blue;"> WELCOME TO VADEN'S CREATIVES AND DESIGNS</h1>
+    </header>
+    <nav>
+        <a onclick="showSection('home')">Home</a>
+        <a onclick="showSection('about')">About</a>
+        <a onclick="showSection('services')">Services</a>
+        <a onclick="showSection('portfolio')">Portfolio</a>
+        <a onclick="showSection('blog')">Blog</a>
+        <a onclick="showSection('contact')">Contact</a>
+    </nav>
+    <section id="home">
+    <b><p>Transforming ideas into stunning visuals. As a graphic design studio in Cameroon, we help businesses and individuals create a lasting impression with custom designs, branding, and digital solutions.</p></b>
+    <img src="https://i.postimg.cc/T1DCp1Hy/markup-26948.png" alt="test image" width="200">
+    <img src="https://i.postimg.cc/Z5Svkn8g/markup-26947.png" alt="test image"width="200">
+  <div style="display: flex; gap: 20px;">
+    <div>
+      <img src="https://i.postimg.cc/YSWqSj4r/IMG-20260310-WA0056.jpg" width="200">
+      <p>free</p>
+      <button>Buy Now</button>
+    </div>
+    <!-- add more products -->
+    <button onclick="showSection('contact')"<button style="background: blue; color: white; padding: 5px 5px; font-size: 8px; border: none;height:20px">Get Started</button>
+</section>
+    <section id="about">
+        <h2>About Us</h2>
+        <p>Hi there! I'm a graphic designer from Cameroon bringing your ideas to life. With a passion for clean designs and bold visuals, I help businesses and individuals tell their stories through stunning visuals. Let's create something awesome together!</p>
+        </section>
+    <section id="services">
+        <h2>Our Services</h2>
+        <ul>
+            <li>Logo Design</li>
+            <li>Branding</li>
+            <li>Social Media Graphics</li>
+            <li>Print Design</li>
+            <li>flyers and posters</li>
+        </ul>
+    </section>
+<section id="portfolio">
+    <h2>Our Portfolio</h2>
+    <div class="portfolio-item">
+        <img src="https://i.postimg.cc/1zb2ZjMF/182404-1080x1920-samsung-1080p-deadpool-background.jpg" alt="Project 1"width="200">
+        <h3>Logo Design for XYZ Company</h3>
+        <p>We created a modern logo for XYZ Company, a startup in Cameroon.</p>
+    </div>
+    <div class="portfolio-item">
+        <img src="https://i.postimg.cc/NFnFPfgN/IMG-20260311-WA0010.jpg" alt="Project 2"width="200">
+        <h3>Social Media Campaign for ABC Business</h3>
+        <p>We designed and managed a social media campaign for ABC Business, increasing engagement by 50%.</p>
+       <img src="https://i.postimg.cc/kg0GdWjN/Screenshot-20260312-010729.png" alt="project 3"width="200">
+       <h4>business flyer made for sneakers</h4>
+       <img src="https://i.postimg.cc/kgmsjnBq/Coming-So-On-20260312-005235-0000.png" alt="Project 4"width="200">
+    </div>
+</section>
+<section id="blog">
+    <h2>Our Blog</h2>
+    <article>
+        <h3>The Importance of Color Theory in Graphic Design</h3>
+        <p>Color theory is a fundamental aspect of graphic design... </p>
+        <a href="                
+    </article>
+    <article>
+        <h3>My Top 5 Graphic Design Tools</h3>
+        <p>As a graphic designer, I use these tools daily... </p>
+        <a href="#">Read more</a>
+    </article>
+</section>
+
+    <section id="contact">
+        <h2>Get in Touch</h2>
+        <p>Email: <a href="mailto:you@example.com">tambobevaden@gmail.com</a></p>
+        <p>Phone: +237653008776</p>
+        <form>
+            <input type="text" placeholder="Name">
+            <input type="email" placeholder="Email">
+            <textarea placeholder="Message"></textarea>
+            <button>Send</button>
+        </form>
+    </section>
+    <footer>
+        <p>&copy; 2026 VADEN's Creatives and designs. All rights reserved.</p>
+    </footer>
+    <script>
+        function showSection(id) {
+            var sections = document.getElementsByTagName('section');
+            for (var i = 0; i < sections.length; i++) {
+                sections[i].style.display = 'none';
+            }
+            document.getElementById(id).style.display = 'block';
+        }
+        showSection('home');
+    </script>
+</body>
+</html>
